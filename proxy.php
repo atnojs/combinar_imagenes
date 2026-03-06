@@ -74,7 +74,7 @@ try {
     // TAREA: MEJORAR PROMPT (MULTIMODAL)
     // ═══════════════════════════════════════════════
     if ($task === 'enhancePrompt') {
-        $model = 'gemini-3-pro-image-preview';
+        $model = 'gemini-3.1-flash-image-preview';
         $url = 'https://generativelanguage.googleapis.com/v1beta/models/'
             . rawurlencode($model)
             . ':generateContent?key='
